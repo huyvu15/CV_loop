@@ -1,0 +1,11 @@
+*.csv
+*.pdf
+*.tex
+*.log
+*.out
+*.aux
+*.docs
+*.doc
+
+
+Images
